@@ -1,0 +1,119 @@
+{
+  "@@locale": "en",
+  "appTitle": "User Management",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "users": "Users",
+  "@users": {
+    "description": "Users tab label"
+  },
+  "blockedUsers": "Blocked Users",
+  "@blockedUsers": {
+    "description": "Blocked users tab label"
+  },
+  "searchUsers": "Search users...",
+  "@searchUsers": {
+    "description": "Search field placeholder"
+  },
+  "blockUser": "Block User",
+  "@blockUser": {
+    "description": "Block user button text"
+  },
+  "unblockUser": "Unblock User",
+  "@unblockUser": {
+    "description": "Unblock user button text"
+  },
+  "confirmBlock": "Confirm Block",
+  "@confirmBlock": {
+    "description": "Confirm block dialog title"
+  },
+  "confirmUnblock": "Confirm Unblock",
+  "@confirmUnblock": {
+    "description": "Confirm unblock dialog title"
+  },
+  "blockUserMessage": "Are you sure you want to block this user?",
+  "@blockUserMessage": {
+    "description": "Confirm block message"
+  },
+  "unblockUserMessage": "Are you sure you want to unblock this user?",
+  "@unblockUserMessage": {
+    "description": "Confirm unblock message"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email label"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading indicator text"
+  },
+  "noUsers": "No users found",
+  "@noUsers": {
+    "description": "Empty state message for users"
+  },
+  "noBlockedUsers": "No blocked users",
+  "@noBlockedUsers": {
+    "description": "Empty state message for blocked users"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error label"
+  },
+  "errorLoadingUsers": "Failed to load users. Please try again.",
+  "@errorLoadingUsers": {
+    "description": "Error message when loading users fails"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "userBlocked": "User blocked successfully",
+  "@userBlocked": {
+    "description": "Success message after blocking user"
+  },
+  "userUnblocked": "User unblocked successfully",
+  "@userUnblocked": {
+    "description": "Success message after unblocking user"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting label"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting label"
+  },
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode setting label"
+  },
+  "systemMode": "System Default",
+  "@systemMode": {
+    "description": "System theme mode label"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "arabic": "Arabic",
+  "@arabic": {
+    "description": "Arabic language option"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "@@locale": "ar",
+  "appTitle": "إدارة المستخدمين",
+  "@appTitle": {
+    "description": "عنوان التطبيق"
+  },
+  "users": "المستخدمون",
+  "@users": {
+    "description": "تسمية تبويب المستخدمين"
+  },
+  "blockedUsers": "المستخدمون المحظورون",
+  "@blockedUsers": {
+    "description": "تسمية تبويب المستخدمين المحظورين"
+  },
+  "searchUsers": "البحث عن مستخدمين...",
+  "@searchUsers": {
+    "description": "نص حقل البحث"
+  },
+  "blockUser": "حظر المستخدم",
+  "@blockUser": {
+    "description": "نص زر الحظر"
+  },
+  "unblockUser": "إلغاء الحظر",
+  "@unblockUser": {
+    "description": "نص زر إلغاء الحظر"
+  },
+  "confirmBlock": "تأكيد الحظر",
+  "@confirmBlock": {
+    "description": "عنوان مربع تأكيد الحظر"
+  },
+  "confirmUnblock": "تأكيد إلغاء الحظر",
+  "@confirmUnblock": {
+    "description": "عنوان مربع تأكيد إلغاء الحظر"
+  },
+  "blockUserMessage": "هل أنت متأكد من حظر هذا المستخدم؟",
+  "@blockUserMessage": {
+    "description": "رسالة تأكيد الحظر"
+  },
+  "unblockUserMessage": "هل أنت متأكد من إلغاء حظر هذا المستخدم؟",
+  "@unblockUserMessage": {
+    "description": "رسالة تأكيد إلغاء الحظر"
+  },
+  "cancel": "إلغاء",
+  "@cancel": {
+    "description": "نص زر الإلغاء"
+  },
+  "confirm": "تأكيد",
+  "@confirm": {
+    "description": "نص زر التأكيد"
+  },
+  "email": "البريد الإلكتروني",
+  "@email": {
+    "description": "تسمية البريد الإلكتروني"
+  },
+  "loading": "جاري التحميل...",
+  "@loading": {
+    "description": "نص مؤشر التحميل"
+  },
+  "noUsers": "لا يوجد مستخدمين",
+  "@noUsers": {
+    "description": "رسالة عدم وجود مستخدمين"
+  },
+  "noBlockedUsers": "لا يوجد مستخدمين محظورين",
+  "@noBlockedUsers": {
+    "description": "رسالة عدم وجود مستخدمين محظورين"
+  },
+  "error": "خطأ",
+  "@error": {
+    "description": "تسمية الخطأ"
+  },
+  "errorLoadingUsers": "فشل تحميل المستخدمين. يرجى المحاولة مرة أخرى.",
+  "@errorLoadingUsers": {
+    "description": "رسالة خطأ عند فشل تحميل المستخدمين"
+  },
+  "retry": "إعادة المحاولة",
+  "@retry": {
+    "description": "نص زر إعادة المحاولة"
+  },
+  "userBlocked": "تم حظر المستخدم بنجاح",
+  "@userBlocked": {
+    "description": "رسالة النجاح بعد حظر المستخدم"
+  },
+  "userUnblocked": "تم إلغاء حظر المستخدم بنجاح",
+  "@userUnblocked": {
+    "description": "رسالة النجاح بعد إلغاء حظر المستخدم"
+  },
+  "settings": "الإعدادات",
+  "@settings": {
+    "description": "عنوان شاشة الإعدادات"
+  },
+  "theme": "المظهر",
+  "@theme": {
+    "description": "تسمية إعداد المظهر"
+  },
+  "language": "اللغة",
+  "@language": {
+    "description": "تسمية إعداد اللغة"
+  },
+  "darkMode": "الوضع الداكن",
+  "@darkMode": {
+    "description": "تسمية الوضع الداكن"
+  },
+  "lightMode": "الوضع الفاتح",
+  "@lightMode": {
+    "description": "تسمية الوضع الفاتح"
+  },
+  "systemMode": "افتراضي النظام",
+  "@systemMode": {
+    "description": "تسمية وضع النظام"
+  },
+  "english": "الإنجليزية",
+  "@english": {
+    "description": "خيار اللغة الإنجليزية"
+  },
+  "arabic": "العربية",
+  "@arabic": {
+    "description": "خيار اللغة العربية"
+  }
+}
